@@ -1,1 +1,1 @@
-# T-nis-Vale
+O schema inicial foi executado no painel Supabase. Antes de uso real, revisar e endurecer as políticas RLS, especialmente atualizações de perfil, desafios e resultados. Este pacote é um protótipo inicial, não uma versão de produção.
